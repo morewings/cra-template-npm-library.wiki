@@ -1,1 +1,9 @@
-Welcome to the cra-template-npm-library wiki!
+# NPM library Create React App template
+
+## Description
+
+[Create React App](https://github.com/facebook/create-react-app) (CRA) template to build and publish NPM libraries with rollup, eslint and stylelint configurations.
+
+## Purpose
+
+This template allows you to use CRA tooling to develop NPM library with some extra tools included. [rollup.js](https://rollupjs.org/guide/en/) is used to build the package for publishing.
