@@ -1,5 +1,7 @@
-# Style options
+## CSS Modules
 
-By default, [css-modules](https://create-react-app.dev/docs/adding-a-css-modules-stylesheet/) implemented.
+By default, [css-modules](https://create-react-app.dev/docs/adding-a-css-modules-stylesheet/) implemented. It's also possible to use some other styling solutions.
 
-It's also possible to use SCSS, Tailwind or Styled Components.
+## SASS/SCSS
+
+There is a [PR](https://github.com/morewings/cra-template-npm-library/pull/891) which demonstrates all needed changes to enable SASS in the library.
