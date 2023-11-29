@@ -1,5 +1,3 @@
-# Quickstart
-
 ## Install
 
 Use package manager of your choice.
