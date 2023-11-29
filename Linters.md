@@ -8,15 +8,29 @@ Thus, every time you commit something [husky](https://github.com/typicode/husky)
 
 If pre-commit hooks not work (e.g., your code is not linted after commit), run `npm run prepare` in your project folder.
 
+## Type check
+
+Type check is integrated into pre-commit hook and also available as package script.
+
+
+```shell script
+npm lint:types # runs tsc in project
+```
+
 ## `eslint`
 
 ```shell script
-npm lint:js # runs eslint in src directory
-npm fix:js # runs eslint in src directory with --fix parameter
+npm lint:code # runs eslint in src directory
+npm fix:code # runs eslint in src directory with --fix parameter
 ```
 
 Template extends `@typescript-eslint/recommended`, `eslint-plugin-react-hooks/recommended`, `eslint-plugin-ssr-friendly/recommended`, `eslint-plugin-storybook/recommended` rules. I added `prettier` to force consistent formatting. Config is available here: `.eslintrc.cjs`.
 
 ## `stylelint`
+
+```shell script
+npm lint:style # runs stylelint in src directory
+npm fix:style # runs stylelint in src directory with --fix parameter
+```
 
 Template includes [stylelint](https://stylelint.io/), to check CSS/SASS/LESS files with [stylelint-config-standard](https://github.com/stylelint/stylelint-config-standard) set of rules. Config is available here: `.stylelintrc`.
