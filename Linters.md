@@ -8,9 +8,19 @@ Thus, every time you commit something [husky](https://github.com/typicode/husky)
 
 If pre-commit hooks not work (e.g., your code is not linted after commit), run `npm run prepare` in your project folder.
 
+## Unit testing
+
+Unit tests are done with [jest](https://jestjs.io/) and [react-testing-library](https://testing-library.com/docs/react-testing-library/intro). Examples are included. Type check is integrated into `pre-push` hook and also available as package script.
+
+Test files are matched by `*.spec.*` or `*.test.*` globs.
+
+```shell script
+npm lint:types # runs jest tests
+```
+
 ## Type check
 
-Type check is integrated into pre-commit hook and also available as package script.
+Type check is integrated into `pre-commit` hook and also available as package script.
 
 
 ```shell script
