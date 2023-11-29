@@ -1,5 +1,3 @@
-# Develop your library
-
 ## Build scripts
 
 ```shell script
