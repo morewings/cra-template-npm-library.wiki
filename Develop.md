@@ -16,7 +16,15 @@ Development takes place inside src directory. There are two subdirectories insid
 
 * `lib` is where your library code should live, this code will be bundled with rollup and published to NPM. Imports from `environment` directory are forbidden, eslint will throw an error. Exports from `src/lib/index.ts` will be included in the library.
 
-* `environment` is where your development code lives (CSS frameworks, demo code, mocks etc.). Contents will not be bundled inside library. `src/index.tsx` defines what CRA will render in browser during development.
+* `environment` is where your development code lives (CSS frameworks, demo code, mocks etc.). Contents will not be bundled inside the library. `src/index.tsx` defines what CRA will render in browser during development.
+
+## Type declarations
+
+Module type declarations can be overridden at `src/types.d.ts`. `src/lib/index.ts` is used as an entry point to collect type definitions for build.
+
+## Build
+
+Library uses rollup to bundle code. Rollup config can be found at `rollup.config.cjs`. CommonJS (`dist/index.cjs.js`) and ES Modules (`dist/index.esm.js`) builds are emitted.
 
 ## Repository structure
 
