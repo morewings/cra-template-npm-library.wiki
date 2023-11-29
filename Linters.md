@@ -1,8 +1,8 @@
 # Code quality tools
 
-Since you are creating library to share with the community, code quality matters a lot. Template provides eslint and stylelint configurations to improve and maintain your code. Code linting is performed inside IDE and when you commit your code.
+Since you are creating a library to share with the community, code quality matters a lot. The template provides eslint and stylelint configurations to improve and maintain your code. Code linting is performed inside IDE and when you commit your code.
 
-Thus, every time you commit something [husky](https://github.com/typicode/husky) will run [lint-staged](https://github.com/okonet/lint-staged) with `eslint --fix` and `stylelint --fix` commands on staged files, preventing you from committing badly formatted code. You can change or disable this behavior inside `.linstagedrc` config file. Before each push tests will run in the same manner.
+Thus, every time you commit something, [husky](https://github.com/typicode/husky) will run [lint-staged](https://github.com/okonet/lint-staged) with `eslint --fix` and `stylelint --fix` commands on staged files, preventing you from committing badly formatted code. You can change or disable this behavior inside `.linstagedrc` config file. Husky config is stored inside `.husky` directory.
 
 ### Troubleshooting
 
